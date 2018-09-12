@@ -28,3 +28,23 @@ Leitura:
 
 Essential .NET: Cap. 4
 CLR via C#: Caps. 1 e 2
+
+Semana 1 - Aula 3 - 11/Set/2018
+====================================
+
+- Assemblies, manifestos e Módulos
+- Processamento de CIL (Common Intermediate Language)
+  . Arquitetura (concetual) baseada em stack
+  . Estado de execução
+    - argumentos (tabela Args) e variáveis locais (tabela Locs)
+    - stack de avaliação
+    Ex: efetuar as operações 10+20-5 em CIL
+- Análise do CIL presente em assemblies e módulos usando a ferramenta ILDASM
+
+Leitura:
+
+Essential .NET: Cap. 4 (metadata)
+CLR via C#: Caps. 1 e 2
+
+**Exercícios**
+- Resolver Exercícios 1 e 2 (ver Wiki)
