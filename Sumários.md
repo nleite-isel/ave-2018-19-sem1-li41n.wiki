@@ -34,8 +34,8 @@ Semana 1 - Aula 3 - 11/Set/2018
 
 - Assemblies, manifestos e Módulos
 - Processamento de CIL (Common Intermediate Language)
-  . Arquitetura (concetual) baseada em stack
-  . Estado de execução
+  - Arquitetura (concetual) baseada em stack
+  - Estado de execução
     - argumentos (tabela Args) e variáveis locais (tabela Locs)
     - stack de avaliação
     Ex: efetuar as operações 10+20-5 em CIL
@@ -48,3 +48,19 @@ CLR via C#: Caps. 1 e 2
 
 **Exercícios**
 - Resolver Exercícios 1 e 2 (ver Wiki)
+
+Semana 2 - Aulas 4 e 5 - 17/Set/2018
+====================================
+
+- Estudo de construções básicas da linguagem IL (programas `Branches.il`, `Loops.il`, `Methods.il`)
+- Interoperabilidade entre linguagens; exemplo envolvendo as linguagens C++/CLI, C# e VB.Net
+  - importância da representação intermédia, metadata, CTS (Common Type System) e dos compiladores .Net
+- _Safe code_, _Verifier_ e ferramenta `PEVerify.exe`
+  - Alteração de código CIL de assembly adicionando um inteiro ao stack de modo a que o stack fique inválido; assemblagem de ficheiros CIL usando `ilasm`
+- Loader (slide 37 de `ave-01-CLI.pdf`)
+- Compilação _Just-In-Time_ (slide 32 de `ave-01-CLI.pdf`)
+
+Leitura:
+    
+Essential .NET: Cap. 4 (metadata)
+CLR via C#: Caps. 1 e 2
