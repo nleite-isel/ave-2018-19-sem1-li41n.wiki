@@ -75,6 +75,7 @@ Semana 2 - Aula 6 - 18/Set/2018
   - Discussão dos problemas de compatibilidade binária existente nos Cenários 1 e 2
 - Introdução ao estudo do _Common Type System_ (CTS)
   - Distinção entre tipos valor vs, tipos referência e valor vs. instância
+- **T.P.C.** - Resolver exercícios 1 a 4 no Wiki **Exercícios**
 
 Leitura:
 
