@@ -3,3 +3,17 @@ Instalar o Visual Studio 2017 em INGLÊS
 
 # Exercício 02
 Escrever o código C# correspondente ao programa IL [ex1.il](https://github.com/nleite-isel/ave-2018-19-sem1-li41n/blob/master/Exercicios/Exercicio%202/ex1.il)
+
+# Exercício 03
+Considere a definição da classe [Program](https://github.com/nleite-isel/ave-2018-19-sem1-li41n/blob/master/Exercicios/Exercicio%203/Prog.il) em _Common Intermediate Language_ (CIL). Indique e justifique (descrevendo o que faz cada um dos métodos), o _output_ resultante da execução do programa. Para consultar o significado das operações IL siga este [link](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.bge?view=netframework-4.7.2).
+
+# Exercício 04
+Considere o código fonte em [Sum.cs](https://github.com/nleite-isel/ave-2018-19-sem1-li41n/blob/master/Exercicios/Exercicio%204/Sum.cs). Compile para `.exe`.
+  - Usando o `ildasm`, grave o código intermédio de `Sum.exe` em `Sum.il`
+  - Abra o `Sum.il` num editor de texto e analise o código intermédio.
+  - No método `SumTwo` presente em `Sum.il`, duplique a instrução `ldarg.0` de maneira a que o argumento no índice 0 seja carregado duas vezes para o _stack_ de avaliação.
+  - Comente a linha com o código `.maxstack 2`
+  - Recompile o _assemly_ usando a ferramenta `ilasm.exe`
+    - `ilasm Sum.il /EXE /OUTPUT=Sum2.exe`
+  - Execute a nova aplicação
+  - Verifique a nova aplicação com o `peverify.exe` e analise o resultado
