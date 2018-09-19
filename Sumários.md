@@ -64,3 +64,19 @@ Leitura:
     
 Essential .NET: Cap. 4 (metadata)
 CLR via C#: Caps. 1 e 2
+
+Semana 2 - Aula 6 - 18/Set/2018
+====================================
+
+- Modelos _unmanaged_ vs._managed_
+  - Cenário 1: usando bibliotecas de ligação estáticas (lib) em C++
+  - Cenário 2: usando bibliotecas de ligação dinâmica (dll) em C++
+  - Cenário 3: modelo _managed_ em C#
+  - Discussão dos problemas de compatibilidade binária existente nos Cenários 1 e 2
+- Introdução ao estudo do _Common Type System_ (CTS)
+  - Distinção entre tipos valor vs, tipos referência e valor vs. instância
+
+Leitura:
+
+Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
+CLR via C#: Caps. 1 e 2
