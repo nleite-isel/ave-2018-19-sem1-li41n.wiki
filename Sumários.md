@@ -81,3 +81,34 @@ Leitura:
 
 Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
 CLR via C#: Caps. 1 e 2
+
+Semana 3 - Aulas 7 e 8 - 24/Set/2018
+====================================
+
+- Esclarecimento de dúvidas relativas à diretiva IL `.maxstack`
+  - URL: [why-is-the-maxstack-directive-optional-in-msil-code](https://stackoverflow.com/questions/9846022/why-is-the-maxstack-directive-optional-in-msil-code)
+- Continuação do estudo do _Common Type System_ (CTS)
+  - manipulação de tipos referência e tipos valor
+  - _Layout_ de um objecto, detalhe do cabeçalho e estrutura com informação do tipo (RTTI - _Runtime Type Information_) - ver slides 10 e 11 de `sessao_-_CTS1.pdf`
+  - Coerção de tipos dinâmica, _down-casting_ e _side-castin_g
+  - Operadores `isinst` e `castclass`
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type
+
+Semana 3 - Aula 9 - 25/Set/2018
+====================================
+
+- Continuação do estudo do _Common Type System_ (CTS)
+  - `Object::GetType`, `typeof`, `System.Type` e `RuntimeTypeHandle`
+  - Métodos `Assembly::LoadFrom`, `Assembly::Load` e `GetTypes`; _probing_; _Global Assembly Cache_
+  - Métodos `IsSubclassOf` e `IsAssignableFrom`
+  - Classe `Activator`
+  - **T.P.C.** - Resolver exercício 5 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods
+- CLR Via C#, Ch. 23 - _Assembly Loading_
+- [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
