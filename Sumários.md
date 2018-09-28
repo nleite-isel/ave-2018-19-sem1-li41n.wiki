@@ -90,7 +90,7 @@ Semana 3 - Aulas 7 e 8 - 24/Set/2018
 - Continuação do estudo do _Common Type System_ (CTS)
   - manipulação de tipos referência e tipos valor
   - _Layout_ de um objecto, detalhe do cabeçalho e estrutura com informação do tipo (RTTI - _Runtime Type Information_) - ver slides 10 e 11 de `sessao_-_CTS1.pdf`
-  - Coerção de tipos dinâmica, _down-casting_ e _side-castin_g
+  - Coerção de tipos dinâmica, _down-casting_ e _side-casting_
   - Operadores `isinst` e `castclass`
 
 Leitura:
