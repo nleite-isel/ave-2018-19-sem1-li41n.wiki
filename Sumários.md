@@ -112,3 +112,25 @@ Leitura:
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods
 - CLR Via C#, Ch. 23 - _Assembly Loading_
 - [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
+
+Semana 4 - Aulas 10 e 11 - 1/Out/2018
+====================================
+
+- Propriedades _parameter less_, automáticas (C# 3.0) e _indexers_ (_parameter full_); análise do CIL gerado
+- _Reflection Object Model_
+- `Type::GetMembers`, `MemberInfo` e `BindingFlags`
+- `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
+- Definição de evento e _delegate_; registo de métodos em eventos; reflexão sobre eventos usando o tipo `EventInfo`
+- _Custom Attributes_; 
+  - Papel dos _custom attributes_ como forma de expressão de intenções
+  - Definição de novos atributos:
+    - Parâmetros de atributos com e sem nome
+    - Persistência dos _custom attributes_ na metadata
+  - `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+  - Comparação entre _custom attibutes_ e anotações Java
+  - Inspeção de _custom attributes_ em tempo de execução
+  - `IsDefined()`, `GetCustomAttribute()` e `GetCustomAttributes()`
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
