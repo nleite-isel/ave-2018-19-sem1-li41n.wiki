@@ -142,6 +142,7 @@ Semana 4 - Aula 12 - 2/Out/2018
 - Conclusão do estudo de _Custom Attributes_
 - Campos `readonly` e `const`
 - `struct` `enum`
+- **T.P.C.** - Resolver exercício 6 no Wiki **Exercícios**
 
 Leitura:
 
