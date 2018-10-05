@@ -134,3 +134,15 @@ Semana 4 - Aulas 10 e 11 - 1/Out/2018
 Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+
+Semana 4 - Aula 12 - 2/Out/2018
+====================================
+
+- Conclusão do estudo de _Custom Attributes_
+- Campos `readonly` e `const`
+- `struct` `enum`
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 4.4 Metadata Extensibility, 5.1 Objects and Values, 5.2 Vars, Args and Fields
