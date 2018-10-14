@@ -147,3 +147,33 @@ Semana 4 - Aula 12 - 2/Out/2018
 Leitura:
 
 - Essential .NET: Secs. 3.1 Type Fundamentals, 4.4 Metadata Extensibility, 5.1 Objects and Values, 5.2 Vars, Args and Fields
+
+Semana 5 - Aulas 13 e 14 - 8/Out/2018
+====================================
+
+- `struct` `enum` (conclusão)
+- `initobj` e `newobj`
+- Passagem de parâmetros por referência `ref` e `out`
+  - Exemplo de método que realiza a troca de duas _strings_
+  - Detalhe das operações `ldind.ref` e `stind.ref`
+- _box_ e _unbox_ (introdução)
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+
+
+Semana 5 - Aula 15 - 9/Out/2018
+====================================
+
+- _box_ e _unbox_
+  - Exemplo com tipo valor implementando métodos de instância
+  - Inexistência de compatibilidade binária entre dois tipos valor definidos pelo utilizador (`struct`)
+  - Detalhe das operações `box` e `unbox.any`
+  - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
+- **T.P.C.** - Resolver exercício 7 no Wiki **Exercícios**
+
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
