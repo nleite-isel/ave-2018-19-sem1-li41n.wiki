@@ -24,3 +24,22 @@ O método `GetAssembly(Type t)` de `Assembly` ([Assembly.GetAssembly(Type t)](ht
 
 # Exercício 06
 Considere a classe `Student` presente em [Exercicio6.cs](https://github.com/nleite-isel/ave-2018-19-sem1-li41n/blob/master/Exercicios/Exercicio6/Exercicio6.cs). Implemente a classe `ValidatorAttribute` (presente em [ValidatorAttribute.cs](https://github.com/nleite-isel/ave-2018-19-sem1-li41n/blob/master/Exercicios/Exercicio6/ValidatorAttribute.cs)) que corresponde ao atributo aplicado à propriedade `Nr`. Além de escrever esta classe, complete também a classe `NumberValidator` de acordo com a sugestão de implementação presente nos comentários da classe.
+
+# Exercício 07
+
+> 1. class Sammy : Attribute { public int Nr { get; set; } }  
+> 2. [Sammy(Nr = 71)] class Game { }  
+> 3. [Sammy(Nr = App.Foo())] class Deal { }  
+> 4. public class App {  
+> 5. &nbsp;&nbsp;public static int Foo() { return 17; }  
+> 6. &nbsp;&nbsp;static void Main() {  
+> 7. &nbsp;&nbsp;&nbsp;&nbsp;typeof(Game).GetCustomAttribute<Sammy>().Nr = 19;  
+> 8. &nbsp;&nbsp;&nbsp;&nbsp;Console.WriteLine(typeof(Game).GetCustomAttribute<Sammy>().Nr);  
+> 9. &nbsp;&nbsp;}  
+> 10. }
+
+Para a definição dada de `Sammy`, `Game`, `Deal` e `App`:  
+a) __ a instrução da linha 3 dá erro de compilação.  
+b) __ a instrução da linha 8 retorna 71.  
+c) __ a instrução da linha 7 lança uma excepção.  
+d) __ a instrução `(new Sammy()).Nr = 15;` dá erro de compilação.
