@@ -177,3 +177,19 @@ Semana 5 - Aula 15 - 9/Out/2018
 Leitura:
 
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+
+Semana 6 - Aulas 16 e 17 - 15/Out/2018
+====================================
+
+- Aula Prática: Esclarecimento de dúvidas do 1.º Trabalho
+
+Semana 6 - Aula 18 - 16/Out/2018
+====================================
+
+- ...
+- **T.P.C.** - Resolver exercício 8 no Wiki **Exercícios**
+
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
