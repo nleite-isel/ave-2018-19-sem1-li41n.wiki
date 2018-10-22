@@ -43,3 +43,21 @@ a) __ a instrução da linha 3 dá erro de compilação.
 b) __ a instrução da linha 8 retorna 71.  
 c) __ a instrução da linha 7 lança uma excepção.  
 d) __ a instrução `(new Sammy()).Nr = 15;` dá erro de compilação.
+
+# Exercício 08
+
+> interface IBean {  
+> &nbsp;&nbsp;void Set(int v);  
+> &nbsp;&nbsp;int Get();  
+> }   
+> struct S : IBean {   
+> &nbsp;&nbsp;public int x;   
+> &nbsp;&nbsp;public void Set(int v) { this.x = v; }  
+> &nbsp;&nbsp;public int Get() { return this.x; }  
+> }
+
+Dadas as variáveis `s` e `i` definidas pelas expressões: `S s = new S(); IBean i = s;`  
+a) __ A execução de `((IBean) s).Set(11); Console.WriteLine(s.x);` tem o _output_ 11.  
+b) __ A execução de `((S) i).Set(11); Console.WriteLine(i.Get());`  tem o _output_ 11.  
+c) __ A execução de `s.x = 11; Console.WriteLine(i.Get());` tem o _output_ 11.  
+d) __ A execução de `s.Set(11); Console.WriteLine(i.Get());` tem o _output_ 11.
