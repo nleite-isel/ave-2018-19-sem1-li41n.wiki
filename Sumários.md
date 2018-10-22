@@ -186,10 +186,10 @@ Semana 6 - Aulas 16 e 17 - 15/Out/2018
 Semana 6 - Aula 18 - 16/Out/2018
 ====================================
 
-- ...
+- `Equals` vs `ReferenceEquals`
+  Análise de diferentes formas de implementar o método `Equals` e seus problemas na presença de classes derivadas.
 - **T.P.C.** - Resolver exercício 8 no Wiki **Exercícios**
-
 
 Leitura:
 
-- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+- Essential .NET: Secs. 5.2 Vars, Args and Fields, 5.3 Equivalence vs Identity, 5.4 Boxing
