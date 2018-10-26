@@ -193,3 +193,27 @@ Semana 6 - Aula 18 - 16/Out/2018
 Leitura:
 
 - Essential .NET: Secs. 5.2 Vars, Args and Fields, 5.3 Equivalence vs Identity, 5.4 Boxing
+
+Semana 7 - Aulas 19 e 20 - 22/Out/2018
+====================================
+
+- Aula Prática: Esclarecimento de dúvidas do 1.º Trabalho
+
+Semana 7 - Aula 21 - 23/Out/2018
+====================================
+
+- Implementação de igualdade em objetos e valores
+  - Método `Equals` em `System.ValueType`
+  - Cuidados a ter na redefinição do método `Equals`
+- Cuidados a ter na redefinição do método `GetHashCode`
+- Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+
+Leitura:
+- Ligações sobre os métodos `Equals` e `GetHashCode`:
+  - [https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal](https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal)
+  - [https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html](https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html)
+  - [https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique](https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique)
+  - [https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode](https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode)
+  - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
+  - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
+- MSDN (`System.Reflection.Emit`)
