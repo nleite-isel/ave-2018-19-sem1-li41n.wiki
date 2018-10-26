@@ -173,7 +173,6 @@ Semana 5 - Aula 15 - 9/Out/2018
   - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
 - **T.P.C.** - Resolver exercício 7 no Wiki **Exercícios**
 
-
 Leitura:
 
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
