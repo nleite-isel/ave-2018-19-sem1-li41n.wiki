@@ -217,3 +217,17 @@ Leitura:
   - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
   - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
 - MSDN (`System.Reflection.Emit`)
+
+Semana 8 - Aula 22-23 - 29/Out/2018
+======================================
+
+- Avaliação do Primeiro Trabalho
+
+Semana 8 - Aula 24 - 30/Out/2018
+======================================
+
+- Implementação de um logger usando emissão de código IL
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
