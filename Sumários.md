@@ -231,3 +231,38 @@ Semana 8 - Aula 24 - 30/Out/2018
 Leitura:
 
 - MSDN (`System.Reflection.Emit`)
+
+Semana 9 - Aula 25-26 - 5/Nov/2018
+======================================
+
+- Conclusão da aula anterior
+  - Implementação de um logger usando emissão de código IL
+- Realização de testes de desempenho: classe `NBench`
+- Considerações a ter nos testes de desempenho
+- Compilação JIT, tabela de métodos e _stubs_
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
+  - Tabela de métodos e `CORINFO_CLASS_STRUCT`
+  - Convenções de chamada e formas de passagem de parâmetros numa arquitectura IA32: em registos ou no _stack_
+  - Evidenciar o `this` como o 1.º argumento passado a um método de instância
+  - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
+  - Métodos de instância requerem uma referência para a instância chamada - _target_;
+- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico); 
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
+
+Semana 9 - Aula 27 - 6/Nov/2018
+======================================
+
+- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico); exemplos
+- Demonstração da chamada a um método da base virtual com a instrução `callvirt`, resultando num ciclo infinito.
+- Exercícios: 
+  - Escrever código IL de criação de instância e invocação de método (`new C().M();` e `C c = new C(); c.M();`)
+  - Escrever código IL de invocação de construtor de classe base
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e stubs - D. Box Sec. 6.1 JIT Compilation
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do target)) - D. Box Sec. 6.2 Method Invocation
