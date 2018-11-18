@@ -266,3 +266,23 @@ Leitura:
 
 - Compilação JIT, tabela de métodos e stubs - D. Box Sec. 6.1 JIT Compilation
 - Despacho estático vs Dinâmico (`call` e `callvirt` (validação do target)) - D. Box Sec. 6.2 Method Invocation
+
+Semana 10 - Aula 28 e 29 - 12/Nov/2018
+======================================
+
+- Aula Prática: Esclarecimento de dúvidas do 2.º Trabalho
+
+Semana 10 - Aula 30 - 13/Nov/2018
+======================================
+
+- Recapitulação da aula anterior: 
+  - Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico);
+- Demonstração da verificação feita por `callvirt`; exemplos
+- Atributos de métodos: `virtual`, `new` e `override`
+- Exemplos do resultado do _layout_ da tabela de métodos com a utilização dos atributos anteriores
+- Estudo de casos de _redefinição_ (`override`) ou "_esconder_" (`new`) de métodos => efeitos no _layout_ da tabela de métodos e resultado na chamada a esses métodos.
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
