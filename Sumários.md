@@ -286,3 +286,12 @@ Leitura:
 
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
 - Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
+
+Semana 11 - Aula 31 e 32 - 19/Nov/2018
+======================================
+
+- Aula Prática: Esclarecimento de dúvidas do 2.º Trabalho
+
+Semana 11 - Aula 33 - 20/Nov/2018
+======================================
+
