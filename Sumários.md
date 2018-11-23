@@ -295,3 +295,9 @@ Semana 11 - Aula 31 e 32 - 19/Nov/2018
 Semana 11 - Aula 33 - 20/Nov/2018
 ======================================
 
+- Conclusão da aula anterior (análise de um exemplo em C#)
+- Interfaces
+
+Leitura:
+
+    Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
