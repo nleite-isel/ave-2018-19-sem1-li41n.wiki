@@ -301,3 +301,23 @@ Semana 11 - Aula 33 - 20/Nov/2018
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
+
+Semana 12 - Aula 34 e 35 - 26/Nov/2018
+======================================
+
+- Aula Prática: Esclarecimento de dúvidas do 2.º Trabalho
+
+Semana 12 - Aula 36 - 27/Nov/2018
+======================================
+
+- _Explicit Interface Method Implementation_ (EIMI)
+- Introdução ao _delegates_
+  - Ponteiros para função em C/C++
+  - Objetos-função em C++
+  - _Delegates_ em C#
+- Associação de métodos a _delegates_
+  - Métodos estáticos e de instância
+
+Leitura:
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
