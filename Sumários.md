@@ -311,13 +311,7 @@ Semana 12 - Aula 36 - 27/Nov/2018
 ======================================
 
 - _Explicit Interface Method Implementation_ (EIMI)
-- Introdução ao _delegates_
-  - Ponteiros para função em C/C++
-  - Objetos-função em C++
-  - _Delegates_ em C#
-- Associação de métodos a _delegates_
-  - Métodos estáticos e de instância
+- Exemplos
 
 Leitura:
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
-- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
