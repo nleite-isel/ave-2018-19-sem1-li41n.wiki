@@ -379,7 +379,7 @@ Semana 14 - Aula 42 - 11/Dez/2018
 - Conclusão do estudo dos Genéricos:
   - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
 - Implementação de objeto enumerável genérico; implementação das interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
-- interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
+- Interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
 - Primitiva `using`;
 - Iteradores _eager_ e _lazy_; keyword `yield`
 
